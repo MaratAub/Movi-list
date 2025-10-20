@@ -1,0 +1,99 @@
+.movies__wrapper {
+    width: 100%;
+    max-width: 930px;
+    min-height: 820px;
+}
+
+.movies__title {
+    padding-left: 70px;
+}
+
+.pre-title{
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: -0.6px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.pre-title span {
+    background-color: #6532F8;
+    border-radius: 200px;
+    border: 1px solid #6532F8;
+    padding: 10px;
+}
+
+.title-1 {
+    font-size: 120px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -4.817px;
+    margin-bottom: 45px;
+}
+
+/* ----------------------------------------- */
+
+.movies {
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+    padding: 60px 70px;
+    background-color:#232323 ;
+    border-radius: 23px;
+}
+
+.movies__form {
+    display: flex;
+    column-gap: 20px;
+}
+
+.movies__field {
+    width: 100%;
+}
+
+.movies__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 16px;
+
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.movies__delete-all-btn {
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    color: inherit;
+    font-weight: 600;
+    font-size: 22px;
+    cursor: pointer;
+    text-transform: capitalize;
+
+    &:hover {
+        color: #6532F8;
+    }
+
+    &:not(.is-visible) {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+.movies__list,
+.movies__empty-message {
+    &:empty {
+        display: none;
+    }
+}
+
+.movies__list {
+    display: grid;
+    row-gap: var(--moviesListRowGap);
+}
+
+.movies__empty-message {
+    text-align: center;
+    color: #ccc;
+}

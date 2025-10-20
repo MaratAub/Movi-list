@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    min-height: 100vh;
+    padding: 100px 30px;
+    font-family: 'Arimo', sans-serif;
+    background-color: var(--color-black);
+    color: #F3F6F9;
+}
+
+input {
+    outline: none;
+}

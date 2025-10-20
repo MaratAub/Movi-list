@@ -1,0 +1,7 @@
+:root {
+    --color-black:#181818;
+
+    --transition-duration: 0.2s;
+
+    --moviesListRowGap: 3px;
+}
